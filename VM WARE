@@ -1,0 +1,289 @@
+# EXPERIMENT 1: INSTALLATION OF VMWARE WORKSTATION
+
+**Subject:** Cloud Computing Laboratory
+
+**Experiment Number:** 01
+
+## 1. AIM
+
+To download and install VMware Workstation Pro on Windows and Ubuntu operating systems and understand the basic concepts of virtualization.
+
+## 2. INTRODUCTION
+
+VMware Workstation Pro is virtualization software used to create and run multiple virtual machines on a single physical computer.
+
+For example, a student using Windows 11 can install Ubuntu Linux inside VMware without removing Windows from the computer.
+
+Similarly, a student using Ubuntu can create another virtual machine and install a supported operating system inside it.
+
+## 3. SOFTWARE REQUIREMENTS
+
+1. VMware Workstation Pro.
+2. Windows 10/11 or a supported Ubuntu version.
+3. Internet connection.
+4. Minimum 8 GB RAM recommended.
+5. Sufficient free disk space.
+
+## 4. IMPORTANT TERMS
+
+| Term | Description |
+|---|---|
+| VMware | Software used for virtualization |
+| Virtual Machine | A computer created inside another computer |
+| Host OS | Main operating system of the laptop |
+| Guest OS | Operating system installed inside VMware |
+| Virtualization | Creating virtual computing environments |
+| ISO File | File used to install an operating system |
+
+# PART A: VMWARE INSTALLATION IN WINDOWS
+
+### Step 1: Open the browser
+
+1. Start your Windows laptop.
+2. Open Google Chrome or Microsoft Edge.
+3. Visit the official VMware website.
+
+Website:
+
+https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion
+
+### Step 2: Download VMware
+
+1. Find VMware Workstation Pro.
+2. Select the Windows installer.
+3. Download the installer.
+4. Wait until the download is completed.
+
+The downloaded file will have an `.exe` extension.
+
+### Step 3: Open the Downloads folder
+
+1. Press Windows + E.
+2. Open the Downloads folder.
+3. Find the VMware installation file.
+
+### Step 4: Start installation
+
+1. Right-click the downloaded installer.
+2. Select Run as administrator.
+3. Click Yes if Windows asks for permission.
+
+### Step 5: Follow the installation wizard
+
+1. Click Next.
+2. Accept the license agreement.
+3. Click Next.
+4. Follow the installation instructions.
+5. Click Install.
+6. Wait for the installation to finish.
+7. Restart the laptop if requested.
+
+### Step 6: Open VMware
+
+1. Click the Windows Start button.
+2. Search for VMware Workstation Pro.
+3. Click the application.
+4. Complete any first-launch setup.
+
+### Step 7: Verify installation
+
+VMware Workstation should open successfully.
+
+Windows students can also open PowerShell and check:
+
+```powershell
+Get-Command vmware
+```
+
+If the command is not found, it does not necessarily mean installation failed. Verify by opening VMware from the Start Menu.
+
+**Expected Output:** VMware Workstation Pro opens successfully.
+
+---
+
+# PART B: VMWARE INSTALLATION IN UBUNTU
+
+### Step 1: Start Ubuntu
+
+1. Switch on your laptop.
+2. Log in to Ubuntu.
+3. Wait until the desktop appears.
+
+### Step 2: Open Terminal
+
+Press the following keyboard shortcut:
+
+```text
+Ctrl + Alt + T
+```
+
+The Terminal window will open.
+
+### Step 3: Update Ubuntu
+
+Type the following command:
+
+```bash
+sudo apt update
+```
+
+Press Enter.
+
+Ubuntu may ask for your password.
+
+Enter your password and press Enter.
+
+**Note:** When typing the password in Ubuntu Terminal, the characters will not appear. This is normal.
+
+### Step 4: Install required packages
+
+Execute:
+
+```bash
+sudo apt install build-essential gcc make perl linux-headers-$(uname -r) -y
+```
+
+Wait until the installation finishes.
+
+These packages provide tools that VMware may need to build its kernel components.
+
+### Step 5: Download VMware
+
+1. Open Firefox or Chrome.
+2. Visit:
+
+https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion
+
+3. Select the Linux installer.
+4. Download the `.bundle` file.
+5. Wait until the download completes.
+
+### Step 6: Open the Downloads directory
+
+Return to Terminal.
+
+Type:
+
+```bash
+cd ~/Downloads
+```
+
+Press Enter.
+
+### Step 7: Check the downloaded installer
+
+Type:
+
+```bash
+ls VMware-Workstation*
+```
+
+Press Enter.
+
+This displays the downloaded VMware installer filename.
+
+### Step 8: Give installation permission
+
+Type:
+
+```bash
+chmod +x VMware-Workstation-Full-*.bundle
+```
+
+Press Enter.
+
+### Step 9: Start installation
+
+Type:
+
+```bash
+sudo ./VMware-Workstation-Full-*.bundle
+```
+
+Press Enter.
+
+Follow the installation wizard.
+
+### Step 10: Open VMware
+
+After installation, type:
+
+```bash
+vmware
+```
+
+Press Enter.
+
+VMware Workstation should open.
+
+### Step 11: Verify installation
+
+Execute:
+
+```bash
+vmware --version
+```
+
+If the version is displayed, VMware is installed and accessible.
+
+**Expected Output:** VMware Workstation opens successfully.
+
+---
+
+# PART C: INSTALLATION VERIFICATION
+
+Both Windows and Ubuntu students must verify the following:
+
+1. VMware Workstation is installed.
+2. VMware Workstation opens successfully.
+3. The main application interface is displayed.
+4. The option to create a new virtual machine is available.
+
+# PART D: COMMON ERRORS AND SOLUTIONS
+
+| Problem | Possible Solution |
+|---|---|
+| VMware installer does not open | Check the downloaded installer and system compatibility |
+| Insufficient disk space | Free up storage space |
+| Virtualization error | Check Intel VT-x or AMD-V support and BIOS/UEFI settings |
+| Ubuntu kernel module error | Check kernel headers and VMware compatibility |
+| VMware command not found | Open VMware from the Applications menu and verify installation |
+| Windows installation permission error | Run the installer as administrator |
+
+# PART E: SCREENSHOTS
+
+Students should attach the following screenshots to their practical records:
+
+1. VMware official download page.
+2. Downloaded VMware installer.
+3. Windows installation wizard OR Ubuntu Terminal installation commands.
+4. Successful installation screen.
+5. VMware Workstation main interface.
+
+# RESULT
+
+VMware Workstation Pro installation procedure was studied and performed on the respective operating system.
+
+# PRECAUTIONS
+
+1. Download VMware only from the official website.
+2. Select the correct installer for your operating system.
+3. Ensure sufficient RAM and disk space.
+4. Do not interrupt the installation.
+5. Follow the instructions carefully.
+
+# REFERENCES
+
+Official VMware Website:
+
+https://www.vmware.com/
+
+Official VMware Documentation:
+
+https://techdocs.broadcom.com/
+
+---
+
+**CLOUD COMPUTING LABORATORY**
+
+**END OF EXPERIMENT 01**
